@@ -166,8 +166,10 @@ public class EasyRPCClient implements ClientModInitializer {
             // Details: Nickname with actual player name
             presence.setDetails("► " + playerName);
             
-            // Large image with hover text showing modloader and version
-            presence.setBigImage("icon", "Fabric 26.2");
+            // Large image with hover text showing modloader and real Minecraft version
+            Minecraft client = Minecraft.getInstance();
+            String minecraftVersion = client != null ? client.getLaunchedVersion() : "?";
+            presence.setBigImage("icon", "Fabric " + minecraftVersion);
             
             // Set start timestamp for "Time played"
             presence.setStartTimestamps(startTime != null ? startTime.toEpochMilli() / 1000 : 0);

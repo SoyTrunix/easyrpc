@@ -1,6 +1,6 @@
 # EasyRPC
 
-EasyRPC is a simple Dicord Reach Presence (RPC) for Minecraft fabric 26.2.
+EasyRPC is a simple Discord Rich Presence (RPC) for Minecraft Fabric. Compatible desde Minecraft 1.21.11 (26.2) hasta las versiones más recientes.
 
 Just put this mod into mods folder on .minecraft and play.
 
